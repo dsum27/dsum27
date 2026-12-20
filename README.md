@@ -36,3 +36,7 @@ Most of my work lives in private company repositories. My contribution graph is 
 - I work AI-first with **Claude Code** and ship small, reviewable pull requests (about 240 in 2024, 400 in 2025 and 1,000+ in 2026)
 - Built and launched **[sumlerhomes.com](https://sumlerhomes.com)** for a family construction business: an ASP.NET Core and Angular site with an admin content editor, health checks, and CI/CD through GitHub Actions
 - Open-source contribution: added `money` store-type support to data annotations in **[EF Core Power Tools](https://github.com/ErikEJ/EFCorePowerTools/pull/2747)**
+
+### Elsewhere
+
+[LinkedIn](https://www.linkedin.com/in/developerdsum27/)
